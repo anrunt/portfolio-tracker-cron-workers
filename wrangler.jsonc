@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "portfolio-tracker-cron",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-06-24",
+  "workers_dev": false,
+  "triggers": {
+    "crons": []
+  },
+  "vars": {
+    "APP_URL": "https://portfolio-tracker-iota-gray.vercel.app"
+  },
+  "secrets": {
+    "required": ["CRON_SECRET"]
+  },
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1
+  }
+}
