@@ -5,7 +5,10 @@
   "compatibility_date": "2026-06-24",
   "workers_dev": false,
   "triggers": {
-    "crons": []
+    "crons": [
+      "*/15 * * * *",
+      "5 21 * * *"
+    ]
   },
   "vars": {
     "APP_URL": "https://portfolio-tracker-iota-gray.vercel.app"
